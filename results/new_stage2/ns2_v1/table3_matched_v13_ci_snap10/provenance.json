@@ -1,0 +1,9 @@
+{
+  "source": "results/new_stage2/ns2_v1/table3_matched_v13/per_episode.csv",
+  "source_sha256": "299e73888f19fa47ea31a9c0ab5de7d97f0ac9d2cb5e2f3d109c7a7e8bee664b",
+  "bootstrap_code_sha256": "19b00dbae565b577e7284dcfd4903921ad7f4a5596d73857c0505509c78b9d25",
+  "bootstrap": "paired protein resampling preserving protein-category cells",
+  "n_boot": 10000,
+  "seed": 20260925,
+  "scope": "Three contrasts quoted in the manuscript; original point tables unchanged"
+}

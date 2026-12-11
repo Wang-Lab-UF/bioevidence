@@ -1,0 +1,19 @@
+{
+  "n_assays": 33,
+  "n_proteins": 28,
+  "A_official_msa_mean_rho": 0.5263,
+  "B_rebuilt_msa_mean_rho": 0.2656,
+  "A_minus_B": 0.2607,
+  "B_minus_A": -0.2607,
+  "ci95_B_minus_A": [
+    -0.3284,
+    -0.2022
+  ],
+  "ci_excludes_zero": true,
+  "n_boot": 10000,
+  "boot_seed": 20260925,
+  "resampled_unit": "protein",
+  "C_postcutoff_rebuilt_msa_rho": 0.2498,
+  "C_note": "measured on the 25-assay post-cutoff panel, a different protein set and a different panel; reported as a level, not as an isolated effect",
+  "aggregation": "plain mean of per-assay Spearman, matching the acceptance test that validated arm A"
+}

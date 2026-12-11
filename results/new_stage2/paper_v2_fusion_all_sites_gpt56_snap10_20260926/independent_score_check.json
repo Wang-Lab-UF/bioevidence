@@ -1,0 +1,6 @@
+{
+  "checked_correlations": 10600,
+  "max_absolute_difference": 3.3306690738754696e-16,
+  "degenerate": [],
+  "method": "Reconstruct ranks from raw responses; scipy rankdata plus numpy corrcoef; all emitted episode correlations checked"
+}

@@ -1,0 +1,291 @@
+{
+  "assays": [
+    "A4D664_9INFA_Soh_2019",
+    "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+    "AMIE_PSEAE_Wrenbeck_2017",
+    "BLAT_ECOLX_Stiffler_2015",
+    "CAPSD_AAV2S_Sinai_2021",
+    "CAR11_HUMAN_Meitlis_2020_lof",
+    "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+    "CD19_HUMAN_Klesmith_2019_FMC_singles",
+    "DOCK1_MOUSE_Tsuboyama_2023_2M0Y",
+    "DYR_ECOLI_Nguyen_2023",
+    "EPHB2_HUMAN_Tsuboyama_2023_1F0M",
+    "F7YBW8_MESOW_Aakre_2015",
+    "GFP_AEQVI_Sarkisyan_2016",
+    "HCP_LAMBD_Tsuboyama_2023_2L6Q",
+    "HSP82_YEAST_Mishra_2016",
+    "ISDH_STAAW_Tsuboyama_2023_2LHR",
+    "KKA2_KLEPN_Melnikov_2014",
+    "LGK_LIPST_Klesmith_2015",
+    "LYAM1_HUMAN_Elazar_2016",
+    "MAFG_MOUSE_Tsuboyama_2023_1K1V",
+    "MBD11_ARATH_Tsuboyama_2023_6ACV",
+    "MK01_HUMAN_Brenan_2016",
+    "NKX31_HUMAN_Tsuboyama_2023_2L9R",
+    "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+    "OTC_HUMAN_Lo_2023",
+    "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+    "PAI1_HUMAN_Huttinger_2021",
+    "POLG_HCVJF_Qi_2014",
+    "PPM1D_HUMAN_Miller_2022",
+    "PR40A_HUMAN_Tsuboyama_2023_1UZC",
+    "PRKN_HUMAN_Clausen_2023",
+    "Q837P5_ENTFA_Meier_2023",
+    "R1AB_SARS2_Flynn_2022",
+    "RASK_HUMAN_Weng_2022_binding-DARPin_K55",
+    "RL40A_YEAST_Mavor_2016",
+    "RPC1_LAMBD_Li_2019_low-expression",
+    "RS15_GEOSE_Tsuboyama_2023_1A32",
+    "S22A1_HUMAN_Yee_2023_activity",
+    "SDA_BACSU_Tsuboyama_2023_1PV0",
+    "SHOC2_HUMAN_Kwon_2022",
+    "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM",
+    "SRC_HUMAN_Nguyen_2022",
+    "TPMT_HUMAN_Matreyek_2018"
+  ],
+  "draws_per_assay": 3,
+  "fraction_realised": 0.1982,
+  "fraction_requested": 0.2,
+  "n_assays_full": 217,
+  "n_assays_picked": 43,
+  "n_episodes": 129,
+  "n_proteins": 42,
+  "name": "repr_pilot_20pct",
+  "seed": 20261110,
+  "selection_inputs": "assay metadata only; no model score, no arm coverage",
+  "strata": [
+    {
+      "assays": [
+        "GFP_AEQVI_Sarkisyan_2016",
+        "LGK_LIPST_Klesmith_2015"
+      ],
+      "coarse_selection_type": "Activity",
+      "n_assays_full": 11,
+      "n_assays_picked": 2,
+      "share_full": 0.0507,
+      "share_picked": 0.0465,
+      "taxon": "Eukaryote"
+    },
+    {
+      "assays": [
+        "OTC_HUMAN_Lo_2023",
+        "PAI1_HUMAN_Huttinger_2021",
+        "S22A1_HUMAN_Yee_2023_activity",
+        "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM"
+      ],
+      "coarse_selection_type": "Activity",
+      "n_assays_full": 20,
+      "n_assays_picked": 4,
+      "share_full": 0.0922,
+      "share_picked": 0.093,
+      "taxon": "Human"
+    },
+    {
+      "assays": [
+        "AMIE_PSEAE_Wrenbeck_2017",
+        "Q837P5_ENTFA_Meier_2023"
+      ],
+      "coarse_selection_type": "Activity",
+      "n_assays_full": 10,
+      "n_assays_picked": 2,
+      "share_full": 0.0461,
+      "share_picked": 0.0465,
+      "taxon": "Prokaryote"
+    },
+    {
+      "assays": [
+        "RPC1_LAMBD_Li_2019_low-expression"
+      ],
+      "coarse_selection_type": "Activity",
+      "n_assays_full": 2,
+      "n_assays_picked": 1,
+      "share_full": 0.0092,
+      "share_picked": 0.0233,
+      "taxon": "Virus"
+    },
+    {
+      "assays": [],
+      "coarse_selection_type": "Binding",
+      "n_assays_full": 2,
+      "n_assays_picked": 0,
+      "share_full": 0.0092,
+      "share_picked": 0.0,
+      "taxon": "Eukaryote"
+    },
+    {
+      "assays": [
+        "CD19_HUMAN_Klesmith_2019_FMC_singles",
+        "RASK_HUMAN_Weng_2022_binding-DARPin_K55"
+      ],
+      "coarse_selection_type": "Binding",
+      "n_assays_full": 8,
+      "n_assays_picked": 2,
+      "share_full": 0.0369,
+      "share_picked": 0.0465,
+      "taxon": "Human"
+    },
+    {
+      "assays": [],
+      "coarse_selection_type": "Binding",
+      "n_assays_full": 2,
+      "n_assays_picked": 0,
+      "share_full": 0.0092,
+      "share_picked": 0.0,
+      "taxon": "Prokaryote"
+    },
+    {
+      "assays": [],
+      "coarse_selection_type": "Binding",
+      "n_assays_full": 1,
+      "n_assays_picked": 0,
+      "share_full": 0.0046,
+      "share_picked": 0.0,
+      "taxon": "Virus"
+    },
+    {
+      "assays": [],
+      "coarse_selection_type": "Expression",
+      "n_assays_full": 2,
+      "n_assays_picked": 0,
+      "share_full": 0.0092,
+      "share_picked": 0.0,
+      "taxon": "Eukaryote"
+    },
+    {
+      "assays": [
+        "LYAM1_HUMAN_Elazar_2016",
+        "PRKN_HUMAN_Clausen_2023",
+        "TPMT_HUMAN_Matreyek_2018"
+      ],
+      "coarse_selection_type": "Expression",
+      "n_assays_full": 15,
+      "n_assays_picked": 3,
+      "share_full": 0.0691,
+      "share_picked": 0.0698,
+      "taxon": "Human"
+    },
+    {
+      "assays": [],
+      "coarse_selection_type": "Expression",
+      "n_assays_full": 1,
+      "n_assays_picked": 0,
+      "share_full": 0.0046,
+      "share_picked": 0.0,
+      "taxon": "Virus"
+    },
+    {
+      "assays": [
+        "HSP82_YEAST_Mishra_2016",
+        "RL40A_YEAST_Mavor_2016"
+      ],
+      "coarse_selection_type": "OrganismalFitness",
+      "n_assays_full": 8,
+      "n_assays_picked": 2,
+      "share_full": 0.0369,
+      "share_picked": 0.0465,
+      "taxon": "Eukaryote"
+    },
+    {
+      "assays": [
+        "CAR11_HUMAN_Meitlis_2020_lof",
+        "MK01_HUMAN_Brenan_2016",
+        "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+        "PPM1D_HUMAN_Miller_2022",
+        "SHOC2_HUMAN_Kwon_2022",
+        "SRC_HUMAN_Nguyen_2022"
+      ],
+      "coarse_selection_type": "OrganismalFitness",
+      "n_assays_full": 30,
+      "n_assays_picked": 6,
+      "share_full": 0.1382,
+      "share_picked": 0.1395,
+      "taxon": "Human"
+    },
+    {
+      "assays": [
+        "BLAT_ECOLX_Stiffler_2015",
+        "DYR_ECOLI_Nguyen_2023",
+        "F7YBW8_MESOW_Aakre_2015",
+        "KKA2_KLEPN_Melnikov_2014"
+      ],
+      "coarse_selection_type": "OrganismalFitness",
+      "n_assays_full": 18,
+      "n_assays_picked": 4,
+      "share_full": 0.0829,
+      "share_picked": 0.093,
+      "taxon": "Prokaryote"
+    },
+    {
+      "assays": [
+        "A4D664_9INFA_Soh_2019",
+        "CAPSD_AAV2S_Sinai_2021",
+        "POLG_HCVJF_Qi_2014",
+        "R1AB_SARS2_Flynn_2022"
+      ],
+      "coarse_selection_type": "OrganismalFitness",
+      "n_assays_full": 21,
+      "n_assays_picked": 4,
+      "share_full": 0.0968,
+      "share_picked": 0.093,
+      "taxon": "Virus"
+    },
+    {
+      "assays": [
+        "DOCK1_MOUSE_Tsuboyama_2023_2M0Y",
+        "MAFG_MOUSE_Tsuboyama_2023_1K1V",
+        "MBD11_ARATH_Tsuboyama_2023_6ACV"
+      ],
+      "coarse_selection_type": "Stability",
+      "n_assays_full": 17,
+      "n_assays_picked": 3,
+      "share_full": 0.0783,
+      "share_picked": 0.0698,
+      "taxon": "Eukaryote"
+    },
+    {
+      "assays": [
+        "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+        "CBPA2_HUMAN_Tsuboyama_2023_1O6X",
+        "EPHB2_HUMAN_Tsuboyama_2023_1F0M",
+        "NKX31_HUMAN_Tsuboyama_2023_2L9R",
+        "PR40A_HUMAN_Tsuboyama_2023_1UZC"
+      ],
+      "coarse_selection_type": "Stability",
+      "n_assays_full": 23,
+      "n_assays_picked": 5,
+      "share_full": 0.106,
+      "share_picked": 0.1163,
+      "taxon": "Human"
+    },
+    {
+      "assays": [
+        "ISDH_STAAW_Tsuboyama_2023_2LHR",
+        "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+        "RS15_GEOSE_Tsuboyama_2023_1A32",
+        "SDA_BACSU_Tsuboyama_2023_1PV0"
+      ],
+      "coarse_selection_type": "Stability",
+      "n_assays_full": 20,
+      "n_assays_picked": 4,
+      "share_full": 0.0922,
+      "share_picked": 0.093,
+      "taxon": "Prokaryote"
+    },
+    {
+      "assays": [
+        "HCP_LAMBD_Tsuboyama_2023_2L6Q"
+      ],
+      "coarse_selection_type": "Stability",
+      "n_assays_full": 6,
+      "n_assays_picked": 1,
+      "share_full": 0.0276,
+      "share_picked": 0.0233,
+      "taxon": "Virus"
+    }
+  ],
+  "stratified_by": [
+    "coarse_selection_type",
+    "taxon"
+  ]
+}

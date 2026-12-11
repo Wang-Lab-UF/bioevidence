@@ -1,0 +1,12 @@
+{
+ "what": "rank candidates by one number copied out of the SE prompt, no model involved",
+ "aggregation": "PG-LLM nested macro per draw, then draw mean (same as every arm)",
+ "reference": {
+  "Site_Independent (site leaderboard)": 0.3508
+ },
+ "caveats": [
+  "符号是事先声明的，不按标签拟合；实测符号与声明相反的 readout 照实报告，不翻转。",
+  "这是 own-coverage（651 题全部可解析，无模型拒答），与各 arm 的 own-coverage 同口径，但 arm 有拒答、覆盖略少。",
+  "readout 之间高度相关（都源自同一份 MSA/结构注释），不可当作独立预测器叠加。"
+ ]
+}

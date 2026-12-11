@@ -1,0 +1,12 @@
+{
+  "snapshot_dir": "results/new_stage2/paper_v2_analysis_snap10",
+  "snapshot_time": "2026-09-23T18:55:17-0400",
+  "evidence_readout": "sum over all mutated sites of log((mutant_freq + 1e-9) / (wild_type_freq + 1e-9))",
+  "multi_site_convention": "all positions validated against mutation labels; no omitted sites",
+  "legacy_field": "s_evidence_first_site is only for historical first-site panels",
+  "site_table": "evolution_sites.csv.gz supports independent readout reconstruction",
+  "rank_convention": "1 = predicted best",
+  "rankings_preserved": true,
+  "n_candidates": 32550,
+  "n_evolution_sites": 44593
+}

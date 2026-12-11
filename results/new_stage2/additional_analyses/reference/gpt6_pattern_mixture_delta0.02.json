@@ -1,0 +1,92 @@
+{
+  "source": "results/new_stage2/paper_v2_analysis_snap10/exp_1_3a/episode_scores.csv",
+  "coverage": {
+    "n_expected": 651,
+    "n_landed": 300,
+    "n_scorable": 267,
+    "n_uncollected": 351,
+    "collected_failures": {
+      "unparseable_ranking": 23,
+      "other": 10
+    }
+  },
+  "delta": 0.02,
+  "contrasts": {
+    "GEMME": {
+      "observed (collected only)": {
+        "label": "spec:GEMME",
+        "n_common": 267,
+        "n_assays": 89,
+        "n_proteins": 81,
+        "rho_hi": 0.5138861554087102,
+        "rho_lo": 0.43848075520560786,
+        "delta": 0.07540540020310232,
+        "ci_lo": 0.033945506109409114,
+        "ci_hi": 0.11451712282201953,
+        "note": ""
+      },
+      "A: uncollected = tie": {
+        "label": "spec:GEMME",
+        "n_common": 618,
+        "n_assays": 206,
+        "n_proteins": 177,
+        "rho_hi": 0.48219780311209137,
+        "rho_lo": 0.4528133606010804,
+        "delta": 0.029384442511010966,
+        "ci_lo": 0.013885924913582811,
+        "ci_hi": 0.04654029494634432,
+        "note": ""
+      },
+      "B: uncollected -0.02": {
+        "label": "spec:GEMME",
+        "n_common": 618,
+        "n_assays": 206,
+        "n_proteins": 177,
+        "rho_hi": 0.47011424554922343,
+        "rho_lo": 0.4528133606010804,
+        "delta": 0.017300884948143025,
+        "ci_lo": 0.0009295278780841618,
+        "ci_hi": 0.035374443443056104,
+        "note": ""
+      }
+    },
+    "VenusREM": {
+      "observed (collected only)": {
+        "label": "spec:VenusREM",
+        "n_common": 261,
+        "n_assays": 87,
+        "n_proteins": 80,
+        "rho_hi": 0.5131017399953116,
+        "rho_lo": 0.5200908611481166,
+        "delta": -0.006989121152805033,
+        "ci_lo": -0.044700161893399655,
+        "ci_hi": 0.031603070647483834,
+        "note": ""
+      },
+      "A: uncollected = tie": {
+        "label": "spec:VenusREM",
+        "n_common": 609,
+        "n_assays": 203,
+        "n_proteins": 175,
+        "rho_hi": 0.5212403387675958,
+        "rho_lo": 0.5227848498317266,
+        "delta": -0.0015445110641307824,
+        "ci_lo": -0.014722267169229425,
+        "ci_hi": 0.011642161323568382,
+        "note": ""
+      },
+      "B: uncollected -0.02": {
+        "label": "spec:VenusREM",
+        "n_common": 609,
+        "n_assays": 203,
+        "n_proteins": 175,
+        "rho_hi": 0.509128030338477,
+        "rho_lo": 0.5227848498317266,
+        "delta": -0.013656819493249595,
+        "ci_lo": -0.026555106438402934,
+        "ci_hi": -0.00031527834605652,
+        "note": ""
+      }
+    }
+  }
+}

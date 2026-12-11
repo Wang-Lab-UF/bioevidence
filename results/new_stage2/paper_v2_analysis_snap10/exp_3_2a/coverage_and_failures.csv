@@ -1,0 +1,8 @@
+paper_section,experiment,arm,arm_label,run_id,status_or_failure,n,scored_not_zero_filled,expected_cells,finished_records,remaining_cells,snapshot_time
+3.2a,exp_3_2a,gpt55_med_SE,GPT-5.5 · medium · SE,N12,ok,623,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,gpt55_med_SE,GPT-5.5 · medium · SE,N12,safety_block,28,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,gpt55_med_SE,GPT-5.5 · medium · SE,N12,failure_kind:other,28,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,ok,589,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,safety_block,62,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,failure_kind:other,62,yes,651,651,0,2026-09-23T18:55:17-0400
+3.2a,exp_3_2a,site_gpt56_medium,GPT-5.6 Sol · medium · R (site),,ok,199,yes,,199,0,2026-09-23T18:55:17-0400

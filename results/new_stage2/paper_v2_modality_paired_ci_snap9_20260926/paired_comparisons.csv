@@ -1,0 +1,5 @@
+scope,arm_hi,arm_lo,n_common_cells,n_common_assays,rho_hi,rho_lo,delta,ci_lo,ci_hi,n_proteins,n_boot,note,ci_excludes_zero,estimator,seed,ci_method
+all_four_arms_common,SE,S,581,195,0.4334986536624379,0.3986318276641769,0.03486682599826102,0.021884267654418414,0.047486073057787244,166,10000,,True,primary_pg_nested_macro,20260922,paired protein-cluster bootstrap; percentile 95%; unadjusted
+all_four_arms_common,SE,S,581,195,0.4295895837607577,0.4007261424060435,0.028863441354714244,0.01370446948297491,0.04379540163597766,166,10000,,True,legacy_assay_equal_mean,20260922,paired protein-cluster bootstrap; percentile 95%; unadjusted
+all_four_arms_common,SE,E,581,195,0.4334986536624379,0.4051201443521161,0.02837850931032182,0.013456472255617129,0.04275217796302883,166,10000,,True,primary_pg_nested_macro,20260922,paired protein-cluster bootstrap; percentile 95%; unadjusted
+all_four_arms_common,SE,E,581,195,0.4295895837607577,0.3990500742367986,0.030539509523959157,0.019972713798497105,0.04125618187255511,166,10000,,True,legacy_assay_equal_mean,20260922,paired protein-cluster bootstrap; percentile 95%; unadjusted

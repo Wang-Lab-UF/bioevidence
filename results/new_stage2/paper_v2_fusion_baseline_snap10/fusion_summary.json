@@ -1,0 +1,26 @@
+{
+  "alpha_main": 0.5,
+  "alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "n_models": 6,
+  "pearson_gain_vs_capability": 0.832717271265057,
+  "spearman_gain_vs_capability": 0.8285714285714287,
+  "pearson_gain_vs_capability_best_alpha": 0.8543333412658747,
+  "spearman_gain_vs_capability_best_alpha": 0.8285714285714287,
+  "median_candidates_scored": 50,
+  "snapshot_dir": "results/new_stage2/paper_v2_analysis_snap10",
+  "snapshot_time": "2026-09-23T18:55:17-0400",
+  "models": [
+    "Claude Haiku 4.5",
+    "Claude Opus 4.7",
+    "GPT-5.5",
+    "Claude Opus 4.8",
+    "GPT-5.6 Sol",
+    "Claude Opus 5"
+  ],
+  "bootstrap_estimator": "category-preserving paired protein bootstrap",
+  "panel_note": "Six in-house R components; archival sensitivity panel, not the final manuscript panel."
+}

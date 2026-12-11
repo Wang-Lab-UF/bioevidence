@@ -1,0 +1,30 @@
+{
+  "alpha_main": 0.5,
+  "alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "n_models": 6,
+  "pearson_gain_vs_capability": 0.832717271265057,
+  "spearman_gain_vs_capability": 0.8285714285714287,
+  "pearson_gain_vs_capability_best_alpha": 0.8543333412658747,
+  "spearman_gain_vs_capability_best_alpha": 0.8285714285714287,
+  "median_candidates_scored": 50,
+  "snapshot_dir": "results/new_stage2/paper_v2_analysis_snap9",
+  "snapshot_time": "2026-09-23T18:55:17-0400",
+  "models": [
+    "Claude Haiku 4.5",
+    "Claude Opus 4.7",
+    "GPT-5.5",
+    "Claude Opus 4.8",
+    "GPT-5.6 Sol",
+    "Claude Opus 5"
+  ],
+  "source_dir": "results/new_stage2/paper_v2_fusion_baseline_snap9",
+  "source_sha256": {
+    "fusion_baseline.csv": "765fd4e2373478e596f156511af8f6a26d816734a860596b0a8c7c73f76fd5aa",
+    "fusion_alpha_strip.csv": "b90c02855761106fda901bfff731e57b88d4ffb516d2fd8271b6ef7f7e4295ae"
+  },
+  "panel_note": "Per-model scores and intervals retained; correlations recomputed."
+}

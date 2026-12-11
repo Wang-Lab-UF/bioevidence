@@ -1,0 +1,67 @@
+{
+  "aggregation": "pv2_common_panel.temporal_macro (flat mean over observed (study group, draw) cells)",
+  "interval": "pv2_common_panel.paired_group_bootstrap, n_boot=10000, seed=20260922, clusters=study group",
+  "group_identity": {
+    "source": "results/new_stage2/paper_v2_analysis_snap8/exp_1_3b/episode_scores.csv",
+    "assays_compared": 25,
+    "mismatches": [],
+    "n_groups_paper": 15,
+    "n_groups_mapping": 15
+  },
+  "models": {
+    "kimi-k25": {
+      "n_common": 75,
+      "contrasts": [
+        {
+          "scope": "own_coverage",
+          "n_se": 75,
+          "n_r": 75,
+          "rho_se": 0.2892,
+          "rho_r": 0.1835,
+          "diff": 0.1057
+        },
+        {
+          "scope": "common_set",
+          "n_se": 75,
+          "n_r": 75,
+          "rho_se": 0.2892,
+          "rho_r": 0.1835,
+          "diff": 0.1057,
+          "ci_lo": 0.05,
+          "ci_hi": 0.1631,
+          "n_groups": 15,
+          "n_boot": 10000,
+          "boot_seed": 20260922
+        }
+      ],
+      "weights_released": "2026-01-27"
+    },
+    "qwen3-235b-thinking": {
+      "n_common": 64,
+      "contrasts": [
+        {
+          "scope": "own_coverage",
+          "n_se": 64,
+          "n_r": 74,
+          "rho_se": 0.229,
+          "rho_r": 0.0888,
+          "diff": 0.1402
+        },
+        {
+          "scope": "common_set",
+          "n_se": 64,
+          "n_r": 64,
+          "rho_se": 0.229,
+          "rho_r": 0.0655,
+          "diff": 0.1635,
+          "ci_lo": 0.0927,
+          "ci_hi": 0.2479,
+          "n_groups": 15,
+          "n_boot": 10000,
+          "boot_seed": 20260922
+        }
+      ],
+      "weights_released": "2025-07-25"
+    }
+  }
+}

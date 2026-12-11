@@ -1,0 +1,15 @@
+{
+  "alpha": 0.5,
+  "epsilon": 1e-09,
+  "structure_feature": "cn",
+  "snapdir": "results/new_stage2/paper_v2_analysis_snap10",
+  "n_boot": 10000,
+  "seed": 20260922,
+  "n_episodes_considered": 651,
+  "candidate_level_S_ro_gaps": {
+    "plddt_below_70": 3143,
+    "cn_not_computed": 450
+  },
+  "structure_score": "-sum(contact number over mutated positions)",
+  "note": "zero-shot throughout; alpha fixed at 0.5 and never chosen against these results; pLDDT is a gate upstream, never a score"
+}

@@ -1,0 +1,9 @@
+scope,arm,condition,nested_macro_rho,n_cells,n_assays,delta_vs_R,ci,snapshot,source
+own_coverage,gpt56_med_R,R,0.314354,589,198,,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+own_coverage,gpt56_med_S,S,0.399381,589,199,0.085027,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+own_coverage,gpt56_med_E,E,0.398506,589,197,0.084152,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+own_coverage,gpt56_med_SE,SE,0.429477,585,197,0.115123,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+all_arms_common,gpt56_med_R,R,0.316248,581,195,,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+all_arms_common,gpt56_med_S,S,0.400726,581,195,0.084478,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+all_arms_common,gpt56_med_E,E,0.39905,581,195,0.082802,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl
+all_arms_common,gpt56_med_SE,SE,0.42959,581,195,0.113342,not computed (arms not in the analysis registry),paper_v2_analysis_snap9,results/new_stage2/paper_v2_analysis_snap9/_cache/episode_rows.jsonl

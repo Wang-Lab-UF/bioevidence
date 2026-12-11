@@ -1,0 +1,8 @@
+readout,label,stated_sign,rho,draw_se,n_episodes,n_assays,note
+log_mut_over_wt,log(Mutant freq / Wild-type freq),+1（值大 = fitness 高）,0.3093,0.0054,651,217,站点 Site_Independent 基线用的就是这一类量
+rsa,rsa,+1（值大 = fitness 高）,0.2901,0.0074,630,210,相对溶剂可及性，越高越暴露、越可能容忍突变
+mut_freq,mut_freq,+1（值大 = fitness 高）,0.267,0.0029,650,217,突变体在 MSA 中的频率，越高越可能被容忍
+entropy,entropy,+1（值大 = fitness 高）,0.2532,0.0015,651,217,位点熵，越高越可变
+neighbors,neighbors,-1（值大 = fitness 低）,0.2425,0.0117,630,210,8 A 内非局部邻居数，越多越埋藏
+wt_freq,wt_freq,-1（值大 = fitness 低）,0.2405,0.0028,651,217,野生型频率，越高说明该位点越保守、突变越可能有害
+plddt,plddt,-1（值大 = fitness 低）,0.2126,0.0075,642,214,结构置信度，越高通常越是有序核心

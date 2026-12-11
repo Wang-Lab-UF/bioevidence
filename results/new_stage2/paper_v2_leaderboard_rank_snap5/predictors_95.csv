@@ -1,0 +1,96 @@
+predictor,rho,group,type,description
+VenusREM,0.5234,msa_struct,Structure & MSA,VenusREM
+ProSST-2048,0.5119,msa_struct,Single sequence & Structure,ProSST (K=2048)
+ProSST-4096,0.4993,msa_struct,Single sequence & Structure,ProSST (K=4096)
+S3F_MSA,0.4939,msa_struct,Structure & MSA,S3F with MSA retrieval
+S2F_MSA,0.4842,msa_struct,Structure & MSA,S2F with MSA retrieval
+ProSST-1024,0.4832,msa_struct,Single sequence & Structure,ProSST (K=1024)
+ESCOTT,0.477,msa_struct,Structure & MSA,ESCOTT
+ProSST-128,0.4723,msa_struct,Single sequence & Structure,ProSST (K=128)
+PoET,0.4707,msa_struct,MSA,PoET (200M)
+S3F,0.4694,msa_struct,Single sequence & Structure,"S3F (Sequence, Structure & Surface)"
+ProSST-512,0.469,msa_struct,Single sequence & Structure,ProSST (K=512)
+RSALOR,0.466,msa_struct,Structure & MSA,RSALOR model
+ESM3,0.4596,msa_struct,"Single sequence, Structure & Function annotations",ESM3 open (1.4B params)
+SaProt_650M_AF2,0.4573,msa_struct,Single sequence & Structure,SaProt (650M)
+VespaG,0.4554,single_seq,Single sequence,VespaG model
+GEMME,0.4509,msa_struct,MSA,GEMME model
+S2F,0.4508,msa_struct,Single sequence & Structure,S2F (Sequence & Structure)
+TranceptEVE_M,0.4496,msa_struct,MSA,TranceptEVE Medium model (Tranception Medium & retrieved EVE model)
+TranceptEVE_L,0.4495,msa_struct,MSA,TranceptEVE Large model (Tranception Large & retrieved EVE model)
+TranceptEVE_S,0.4481,msa_struct,MSA,TranceptEVE Small model (Tranception Small & retrieved EVE model)
+ProtSSN_ensemble,0.4442,msa_struct,Single sequence & Structure,ProtSSN (ensemble of 9 models)
+ProSST-20,0.4435,msa_struct,Single sequence & Structure,ProSST (K=20)
+ProtSSN_k30_h768,0.4368,msa_struct,Single sequence & Structure,"ProtSSN (k=30, h=768)"
+ProtSSN_k20_h1280,0.4367,msa_struct,Single sequence & Structure,"ProtSSN (k=20, h=1280)"
+ProtSSN_k20_h512,0.4354,msa_struct,Single sequence & Structure,"ProtSSN (k=20, h=512)"
+EVE_ensemble,0.435,msa_struct,MSA,EVE model (ensemble of 5 independently-trained models)
+ProtSSN_k30_h512,0.4349,msa_struct,Single sequence & Structure,"ProtSSN (k=30, h=512)"
+VESPA,0.4346,single_seq,Single sequence,VESPA model
+MSA_Transformer_ensemble,0.4345,msa_struct,MSA,MSA Transformer (ensemble of 5 MSA samples)
+ProtSSN_k20_h768,0.4341,msa_struct,Single sequence & Structure,"ProtSSN (k=20, h=768)"
+Tranception_L,0.4329,msa_struct,MSA,Tranception Large model (700M params) with retrieval
+ProtSSN_k30_h1280,0.4316,msa_struct,Single sequence & Structure,"ProtSSN (k=30, h=1280)"
+ProtSSN_k10_h1280,0.431,msa_struct,Single sequence & Structure,"ProtSSN (k=10, h=1280)"
+EVE_single,0.428,msa_struct,MSA,EVE model (single seed)
+Tranception_M,0.4247,msa_struct,MSA,Tranception Medium model (300M params) with retrieval
+ProtSSN_k10_h512,0.4236,msa_struct,Single sequence & Structure,"ProtSSN (k=10, h=512)"
+MSA_Transformer_single,0.4211,msa_struct,MSA,MSA Transformer (single MSA sample)
+ESM-IF1,0.421,msa_struct,Structure,ESM-IF1 model
+ProtSSN_k10_h768,0.4197,msa_struct,Single sequence & Structure,"ProtSSN (k=10, h=768)"
+SiteRM,0.4168,msa_struct,MSA,SiteRM
+Tranception_S,0.4166,msa_struct,MSA,Tranception Small model (85M params) with retrieval
+DeepSequence_ensemble,0.4136,msa_struct,MSA,DeepSequence model (ensemble of 5 independently-trained models)
+ESM2_650M,0.4107,single_seq,Single sequence,ESM2 model (650M params)
+ESM1v_ensemble,0.4084,single_seq,Single sequence,ESM-1v (ensemble of 5 independently-trained models)
+SaProt_35M_AF2,0.4075,msa_struct,Single sequence & Structure,SaProt (35M)
+ESMC-300M,0.4066,single_seq,Single sequence,ESM-C (300M params)
+ESMC-600M,0.4048,single_seq,Single sequence,ESM-C (600M params)
+xTrimoPGLM-3B-MLM,0.4027,single_seq,Single sequence,"xTrimoPGLM (3B params, MLM)"
+DeepSequence_single,0.4021,msa_struct,MSA,DeepSequence model (single seed)
+ESM2_3B,0.4018,single_seq,Single sequence,ESM2 model (3B params)
+ESM2_15B,0.3991,single_seq,Single sequence,ESM2 model (15B params)
+xTrimoPGLM-10B-MLM,0.3982,single_seq,Single sequence,"xTrimoPGLM (10B params, MLM)"
+MIFST,0.3952,msa_struct,Single sequence & Structure,MIF-ST model
+Progen3_3b,0.3939,single_seq,Single sequence,Progen3 model (3B params)
+ESM1b,0.3934,single_seq,Single sequence,ESM-1b (w/ Brandes et al. extensions)
+Progen2_xlarge,0.3885,single_seq,Single sequence,Progen2 xlarge model (6.4B params)
+VESPAl,0.3882,single_seq,Single sequence,VESPAl model
+EVmutation,0.3875,msa_struct,MSA,EVmutation model
+MIF,0.3869,msa_struct,Structure,MIF model
+ESM2_150M,0.3863,single_seq,Single sequence,ESM2 model (150M params)
+Progen3_1b,0.3849,single_seq,Single sequence,Progen3 model (1B params)
+xTrimoPGLM-1B-MLM,0.3825,single_seq,Single sequence,"xTrimoPGLM (1B params, MLM)"
+Progen2_medium,0.3818,single_seq,Single sequence,Progen2 medium model (760M params)
+Progen2_base,0.3792,single_seq,Single sequence,Progen2 base model (760M params)
+Progen2_large,0.378,single_seq,Single sequence,Progen2 large model (2.7B params)
+RITA_xl,0.3773,single_seq,Single sequence,RITA xlarge model (1.2B params)
+ESM1v_single,0.3759,single_seq,Single sequence,ESM-1v (single seed)
+Wavenet,0.3756,msa_struct,MSA,Wavenet model
+Tranception_L_no_retrieval,0.375,single_seq,Single sequence,Tranception Large model (700M params) without retrieval
+CARP_640M,0.3739,single_seq,Single sequence,CARP model (640M params)
+RITA_l,0.3647,single_seq,Single sequence,RITA large model (680M params)
+xTrimoPGLM-100B-int4,0.3613,single_seq,Single sequence,"xTrimoPGLM (100B params, int4 quantized)"
+Progen3_762m,0.358,single_seq,Single sequence,Progen3 model (762m params)
+RITA_m,0.3529,single_seq,Single sequence,RITA medium model (300M params)
+Site_Independent,0.3508,msa_struct,MSA,Site-Independent model
+Tranception_M_no_retrieval,0.3503,single_seq,Single sequence,Tranception Medium model (300M params) without retrieval
+xTrimoPGLM-1B-CLM,0.3461,single_seq,Single sequence,"xTrimoPGLM (1B params, CLM)"
+Progen3_339m,0.3421,single_seq,Single sequence,Progen3 model (339m params)
+Unirep_evotune,0.339,single_seq,MSA,Unirep model w/ evotuning
+Progen2_small,0.3372,single_seq,Single sequence,Progen2 small model (150M params)
+CARP_76M,0.3272,single_seq,Single sequence,CARP model (76M params)
+ESM2_35M,0.321,single_seq,Single sequence,ESM2 model (35M params)
+Progen3_219m,0.3208,single_seq,Single sequence,Progen3 model (219m params)
+MULAN_small,0.3181,msa_struct,Single sequence & Structure,MULAN
+RITA_s,0.3071,single_seq,Single sequence,RITA small model (85M params)
+Tranception_S_no_retrieval,0.302,single_seq,Single sequence,Tranception Small model (85M params) without retrieval
+Progen3_112m,0.2855,single_seq,Single sequence,Progen3 model (112m params)
+CARP_38M,0.2839,single_seq,Single sequence,CARP model (38M params)
+ProteinMPNN,0.2495,msa_struct,Structure,ProteinMPNN model
+xTrimoPGLM-3B-CLM,0.231,single_seq,Single sequence,"xTrimoPGLM (3B params, CLM)"
+ESM2_8M,0.2286,single_seq,Single sequence,ESM2 model (8M params)
+ProtGPT2,0.1945,single_seq,Single sequence,ProtGPT2 model
+Unirep,0.1907,single_seq,Single sequence,Unirep model
+CARP_600K,0.1162,single_seq,Single sequence,CARP model (600K params)
+xTrimoPGLM-7B-CLM,0.1048,single_seq,Single sequence,"xTrimoPGLM (7B params, CLM)"

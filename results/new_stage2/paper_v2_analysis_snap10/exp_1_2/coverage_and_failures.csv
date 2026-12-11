@@ -1,0 +1,16 @@
+paper_section,experiment,arm,arm_label,run_id,status_or_failure,n,scored_not_zero_filled,expected_cells,finished_records,remaining_cells,snapshot_time
+1.2,exp_1_2,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,ok,589,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,safety_block,62,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,gpt56_med_R,GPT-5.6 Sol · medium · R,P1,failure_kind:other,62,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose25,GPT-5.6 Sol · medium · SE 25%,N1,ok,596,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose25,GPT-5.6 Sol · medium · SE 25%,N1,safety_block,55,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose25,GPT-5.6 Sol · medium · SE 25%,N1,failure_kind:other,55,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose50,GPT-5.6 Sol · medium · SE 50%,N2,ok,589,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose50,GPT-5.6 Sol · medium · SE 50%,N2,safety_block,62,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose50,GPT-5.6 Sol · medium · SE 50%,N2,failure_kind:other,62,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose75,GPT-5.6 Sol · medium · SE 75%,N3,ok,586,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose75,GPT-5.6 Sol · medium · SE 75%,N3,safety_block,65,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,dose75,GPT-5.6 Sol · medium · SE 75%,N3,failure_kind:other,65,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,gpt56_med_SE,GPT-5.6 Sol · medium · SE,P1,ok,585,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,gpt56_med_SE,GPT-5.6 Sol · medium · SE,P1,safety_block,66,yes,651,651,0,2026-09-23T18:55:17-0400
+1.2,exp_1_2,gpt56_med_SE,GPT-5.6 Sol · medium · SE,P1,failure_kind:other,66,yes,651,651,0,2026-09-23T18:55:17-0400

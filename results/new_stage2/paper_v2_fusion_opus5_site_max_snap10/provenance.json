@@ -1,0 +1,10 @@
+{
+  "scored_rows_source": "results/new_stage2/paper_v2_analysis_snap10/_cache/episode_rows.jsonl",
+  "cache_sha256": "900dc846f4d9ddeed4993795f8ca497d5a123f5df9c524d5b7a572c8ae4598ea",
+  "script": "scripts/new_stage2/paper_v2/pv2_fusion_opus5_site_max.py",
+  "script_sha256": "8ea81984ffacd122e5c6cf1ae5e897d1916baddb37fc3e398a523f5311b8aa41",
+  "bootstrap": "paired protein resampling preserving protein-category cells",
+  "n_boot": 10000,
+  "seed": 20260922,
+  "coverage_note": "532 triple-shared cells reconstructed from frozen scored rows, replacing the older 423-cell sensitivity summary. Every re-read response reproduces its frozen episode Spearman to 1e-12. Main six-model fusion panel is unchanged."
+}

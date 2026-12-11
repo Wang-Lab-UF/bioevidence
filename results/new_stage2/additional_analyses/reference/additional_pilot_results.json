@@ -1,0 +1,353 @@
+{
+  "n_boot": 10000,
+  "seed": 20260922,
+  "model": "claude-opus-5",
+  "effort": "medium",
+  "channel": "anthropic-batch-api",
+  "by_parser": {
+    "audited": {
+      "arms": {
+        "R": {
+          "n_cells": 324,
+          "n_scorable": 287,
+          "n_refused": 37,
+          "n_unparsable": 0,
+          "n_assays": 97,
+          "n_proteins": 90,
+          "own_coverage_rho": 0.34776336047417694,
+          "draw_se": 0.012701447824628965
+        },
+        "L": {
+          "n_cells": 324,
+          "n_scorable": 285,
+          "n_refused": 39,
+          "n_unparsable": 0,
+          "n_assays": 95,
+          "n_proteins": 88,
+          "own_coverage_rho": 0.362000774280168,
+          "draw_se": 0.007660497601269891
+        },
+        "SE": {
+          "n_cells": 324,
+          "n_scorable": 287,
+          "n_refused": 37,
+          "n_unparsable": 0,
+          "n_assays": 97,
+          "n_proteins": 90,
+          "own_coverage_rho": 0.4412148620247213,
+          "draw_se": 0.008555782336214717
+        },
+        "table": {
+          "n_cells": 129,
+          "n_scorable": 119,
+          "n_refused": 10,
+          "n_unparsable": 0,
+          "n_assays": 40,
+          "n_proteins": 39,
+          "own_coverage_rho": 0.46949019234172545,
+          "draw_se": 0.00495810323751892
+        },
+        "card": {
+          "n_cells": 129,
+          "n_scorable": 116,
+          "n_refused": 13,
+          "n_unparsable": 0,
+          "n_assays": 39,
+          "n_proteins": 38,
+          "own_coverage_rho": 0.47920030032188776,
+          "draw_se": 0.018702232575753444
+        }
+      },
+      "comparisons": [
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "L",
+          "arm_lo": "R",
+          "n_common_cells": 284,
+          "n_common_assays": 95,
+          "rho_hi": 0.36116569739227,
+          "rho_lo": 0.34639180460909563,
+          "delta": 0.01477389278317437,
+          "ci_lo": -0.005879778928882179,
+          "ci_hi": 0.03446271444382629,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "L - R",
+          "question": "localisation alone: positions named, no biological fields"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "SE",
+          "arm_lo": "L",
+          "n_common_cells": 285,
+          "n_common_assays": 95,
+          "rho_hi": 0.44285598159443323,
+          "rho_lo": 0.362000774280168,
+          "delta": 0.08085520731426521,
+          "ci_lo": 0.05138158785710842,
+          "ci_hi": 0.10705699012379609,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": true,
+          "comparison": "SE - L",
+          "question": "biological payload with localisation held constant"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "SE",
+          "arm_lo": "R",
+          "n_common_cells": 284,
+          "n_common_assays": 95,
+          "rho_hi": 0.44340694483687304,
+          "rho_lo": 0.34639180460909563,
+          "delta": 0.09701514022777741,
+          "ci_lo": 0.06585188043113259,
+          "ci_hi": 0.1312533739837157,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": true,
+          "comparison": "SE - R",
+          "question": "the whole gain this pilot decomposes"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "table",
+          "arm_lo": "SE",
+          "n_common_cells": 118,
+          "n_common_assays": 40,
+          "rho_hi": 0.4702957145579234,
+          "rho_lo": 0.46506691684279167,
+          "delta": 0.005228797715131739,
+          "ci_lo": -0.012003454680635444,
+          "ci_hi": 0.018670354736746074,
+          "n_proteins": 39,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "table - SE",
+          "question": "evidence as one table instead of two blocks"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "card",
+          "arm_lo": "SE",
+          "n_common_cells": 116,
+          "n_common_assays": 39,
+          "rho_hi": 0.47920030032188776,
+          "rho_lo": 0.46503041894339525,
+          "delta": 0.01416988137849251,
+          "ci_lo": -0.0038769674695167027,
+          "ci_hi": 0.03502181407278605,
+          "n_proteins": 38,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "card - SE",
+          "question": "evidence merged per candidate, beside its sequence"
+        }
+      ],
+      "decomposition_on_triple_common": {
+        "n_common_cells": 284,
+        "n_proteins": 88,
+        "rho": {
+          "R": 0.34639180460909563,
+          "L": 0.36116569739227,
+          "SE": 0.44340694483687304
+        },
+        "localisation_L_minus_R": 0.01477389278317437,
+        "payload_SE_minus_L": 0.08224124744460304,
+        "total_SE_minus_R": 0.09701514022777741,
+        "share_localisation": 0.15228440373829716,
+        "share_payload": 0.8477155962617028,
+        "ci_localisation": [
+          -0.005879778928882179,
+          0.03446271444382629
+        ],
+        "ci_payload": [
+          0.05294027657845454,
+          0.1082512005695603
+        ],
+        "ci_total": [
+          0.06585188043113259,
+          0.1312533739837157
+        ]
+      }
+    },
+    "strict": {
+      "arms": {
+        "R": {
+          "n_cells": 324,
+          "n_scorable": 287,
+          "n_refused": 37,
+          "n_unparsable": 0,
+          "n_assays": 97,
+          "n_proteins": 90,
+          "own_coverage_rho": 0.34776336047417694,
+          "draw_se": 0.012701447824628965
+        },
+        "L": {
+          "n_cells": 324,
+          "n_scorable": 284,
+          "n_refused": 39,
+          "n_unparsable": 1,
+          "n_assays": 95,
+          "n_proteins": 88,
+          "own_coverage_rho": 0.3622175412212163,
+          "draw_se": 0.0074447721874229935
+        },
+        "SE": {
+          "n_cells": 324,
+          "n_scorable": 286,
+          "n_refused": 37,
+          "n_unparsable": 1,
+          "n_assays": 97,
+          "n_proteins": 90,
+          "own_coverage_rho": 0.44090259044834484,
+          "draw_se": 0.00880791045744732
+        },
+        "table": {
+          "n_cells": 129,
+          "n_scorable": 119,
+          "n_refused": 10,
+          "n_unparsable": 0,
+          "n_assays": 40,
+          "n_proteins": 39,
+          "own_coverage_rho": 0.46949019234172545,
+          "draw_se": 0.00495810323751892
+        },
+        "card": {
+          "n_cells": 129,
+          "n_scorable": 115,
+          "n_refused": 13,
+          "n_unparsable": 1,
+          "n_assays": 39,
+          "n_proteins": 38,
+          "own_coverage_rho": 0.48025892016598754,
+          "draw_se": 0.01896092501782722
+        }
+      },
+      "comparisons": [
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "L",
+          "arm_lo": "R",
+          "n_common_cells": 283,
+          "n_common_assays": 95,
+          "rho_hi": 0.3613824643333183,
+          "rho_lo": 0.3464811822099237,
+          "delta": 0.014901282123394588,
+          "ci_lo": -0.005721561880659673,
+          "ci_hi": 0.03456772421362539,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "L - R",
+          "question": "localisation alone: positions named, no biological fields"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "SE",
+          "arm_lo": "L",
+          "n_common_cells": 283,
+          "n_common_assays": 95,
+          "rho_hi": 0.4420591046124383,
+          "rho_lo": 0.36217376859251244,
+          "delta": 0.07988533601992587,
+          "ci_lo": 0.05031677595707829,
+          "ci_hi": 0.1061514405403581,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": true,
+          "comparison": "SE - L",
+          "question": "biological payload with localisation held constant"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "SE",
+          "arm_lo": "R",
+          "n_common_cells": 283,
+          "n_common_assays": 95,
+          "rho_hi": 0.44309467326049656,
+          "rho_lo": 0.34633642965272615,
+          "delta": 0.09675824360777041,
+          "ci_lo": 0.06551298485352997,
+          "ci_hi": 0.1310657301054971,
+          "n_proteins": 88,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": true,
+          "comparison": "SE - R",
+          "question": "the whole gain this pilot decomposes"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "table",
+          "arm_lo": "SE",
+          "n_common_cells": 118,
+          "n_common_assays": 40,
+          "rho_hi": 0.4702957145579234,
+          "rho_lo": 0.46506691684279167,
+          "delta": 0.005228797715131739,
+          "ci_lo": -0.012003454680635444,
+          "ci_hi": 0.018670354736746074,
+          "n_proteins": 39,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "table - SE",
+          "question": "evidence as one table instead of two blocks"
+        },
+        {
+          "scope": "matched_shared_coverage",
+          "arm_hi": "card",
+          "arm_lo": "SE",
+          "n_common_cells": 115,
+          "n_common_assays": 39,
+          "rho_hi": 0.48025892016598754,
+          "rho_lo": 0.46563096256402725,
+          "delta": 0.014627957601960284,
+          "ci_lo": -0.0038370065362486176,
+          "ci_hi": 0.03563053172903855,
+          "n_proteins": 38,
+          "n_boot": 10000,
+          "note": "",
+          "ci_excludes_zero": false,
+          "comparison": "card - SE",
+          "question": "evidence merged per candidate, beside its sequence"
+        }
+      ],
+      "decomposition_on_triple_common": {
+        "n_common_cells": 282,
+        "n_proteins": 88,
+        "rho": {
+          "R": 0.3464258072535542,
+          "L": 0.3613386917046144,
+          "SE": 0.4426100678548781
+        },
+        "localisation_L_minus_R": 0.014912884451060204,
+        "payload_SE_minus_L": 0.0812713761502637,
+        "total_SE_minus_R": 0.0961842606013239,
+        "share_localisation": 0.15504495598165402,
+        "share_payload": 0.844955044018346,
+        "ci_localisation": [
+          -0.005719808341513591,
+          0.03465617243854234
+        ],
+        "ci_payload": [
+          0.05184930095850214,
+          0.10727882018631632
+        ],
+        "ci_total": [
+          0.0649081422158483,
+          0.1303836374901147
+        ]
+      }
+    }
+  }
+}
